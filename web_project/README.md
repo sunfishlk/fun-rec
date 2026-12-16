@@ -112,6 +112,20 @@ http://localhost:3000
 - Password: test123456
 
 
+## 数据可视化（报告配图）
+
+`backend/scripts/visualize.py` 生成课程报告 Data Visualization 章节所需的三类图（data / model / results），输出到 `web_project/figures/`（同时写出 `metrics.json`）：
+
+```bash
+cd backend
+uv run python scripts/visualize.py                  # 全部
+uv run python scripts/visualize.py --only data      # 仅 data 类
+uv run python scripts/visualize.py --only model     # 仅 model 类
+uv run python scripts/visualize.py --only results   # 仅 results 类（加载已部署 TF 模型做离线评估）
+```
+
+图表清单、对应报告小节与关键指标见 `figures/README.md`。
+
 ## 测试
 
 ```bash

@@ -26,6 +26,7 @@ dependencies = [
     "passlib[bcrypt]>=1.7.4",
     "uvicorn>=0.38.0",
     "python-multipart>=0.0.20",
+    "matplotlib>=3.8",              # scripts/visualize.py: project report figures
 ]
 
 [project.optional-dependencies]
